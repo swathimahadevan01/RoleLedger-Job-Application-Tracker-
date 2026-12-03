@@ -1,0 +1,6 @@
+{
+  "name": "RoleLedger",
+  "description": "A focused job application tracker built with React, Node.js, Express, and MongoDB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
